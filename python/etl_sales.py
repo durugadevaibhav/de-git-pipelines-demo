@@ -82,3 +82,5 @@ if __name__ == "__main__":
     clean_data = transform_sales_data(raw_data)
 
     print("=== Pipeline Execution Completed Successfully ===")
+
+    # extract
